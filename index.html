@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vier-Gewinnt - Laborprojekt</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <img src="logo/HochschuleEsslingen.png" alt="Logo Hochschule Esslingen">
+        <h1>Vier-Gewinnt - Laborprojekt</h1>
+        <p>Ahmad Alhelal | SWB | ahalit01</p>
+    </header>
+
+    <main>
+        <div class="setup-container">
+            <input type="text" id="player1-name" placeholder="Spieler 1 (Rot)" value="Spieler 1">
+            <input type="text" id="player2-name" placeholder="Spieler 2 (Gelb)" value="Spieler 2">
+            <button id="start-btn" class="btn">Spiel starten</button>
+            <button id="restart-btn" class="btn" style="display: none;">Neustart</button>
+        </div>
+
+        <div id="status-message" class="status-message">Geben Sie Namen ein und starten Sie das Spiel!</div>
+
+        <div id="board" class="board"></div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
